@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>Организаторам • Время чудес</title><link rel="stylesheet" href="../style.css">
+<header><a class="brand" href="../"><span class="mark">✦</span>Время чудес</a><a href="../">К заявке ↗</a></header>
+<main class="admin">
+
+<div role="status" id="status"></div>
+<div id="panel" hidden>
+<div class="card"><div class="row"><h2>Заявки 2026</h2><button class="light" id="refresh">Обновить</button><button class="link" id="exit">Закрыть</button></div>
+<div class="info" id="totals"></div><br>
+<div class="row"><select id="filter" aria-label="Город"></select><button id="export">Скачать Excel</button></div>
+<p id="counts"></p>
+<form id="settings" hidden><h3>Приём заявок в городе</h3>
+<label class="check"><input type="checkbox" id="active">Разрешить приём</label>
+<div class="grid"><label>Лимит заявок<input type="number" id="limit" min="0" max="1000000" required></label><label>Лимит детей<input type="number" id="cap" min="0" max="1000000" required></label></div>
+<small>0 означает без ограничения. Приём остановится при достижении любого лимита. Уже принятые заявки сохранятся.</small>
+<div class="actions"><button>Сохранить настройки</button></div></form></div>
+<div class="card"><h3 id="title"></h3><div class="scroll"><table></table></div></div>
+<div class="card"><h3>Приём по городам</h3><div class="scroll"><table id="summary"></table></div></div>
+</div></main><script src="../config.js"></script><script src="../common.js"></script><script src="../xlsx.full.min.js"></script><script src="admin.js"></script></html>
