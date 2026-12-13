@@ -4,16 +4,16 @@
 <main class="admin">
 
 <div role="status" id="status"></div>
-<div id="panel" hidden>
-<div class="card"><div class="row"><h2>Заявки 2026</h2><button class="light" id="refresh">Обновить</button><button class="link" id="exit">Закрыть</button></div>
-<div class="info" id="totals"></div><br>
-<div class="row"><select id="filter" aria-label="Город"></select><button id="export">Скачать Excel</button></div>
-<p id="counts"></p>
+<div id="panel">
+<div class="card"><div class="row"><h2>Панель управления</h2><button class="light" id="refresh">Обновить</button><button class="link" id="exit">Забыть устройство</button></div>
+<div class="info" id="totals"><b>Заявки 2026</b>Счётчики появятся после подключения таблицы.</div><br>
+<div class="row"><select id="filter" aria-label="Город" disabled><option>Все города</option></select><button disabled id="export">Скачать Excel</button></div>
+<p id="counts">Выберите город для управления приёмом и лимитами.</p>
 <form id="settings" hidden><h3>Приём заявок в городе</h3>
 <label class="check"><input type="checkbox" id="active">Разрешить приём</label>
 <div class="grid"><label>Лимит заявок<input type="number" id="limit" min="0" max="1000000" required></label><label>Лимит детей<input type="number" id="cap" min="0" max="1000000" required></label></div>
 <small>0 означает без ограничения. Приём остановится при достижении любого лимита. Уже принятые заявки сохранятся.</small>
 <div class="actions"><button>Сохранить настройки</button></div></form></div>
-<div class="card"><h3 id="title"></h3><div class="scroll"><table></table></div></div>
+<div class="card"><div class="row"><h3 id="title">Заявки семей</h3><input type="search" id="search" placeholder="Имя, телефон или адрес" aria-label="Поиск"></div><div class="scroll"><table></table></div></div>
 <div class="card"><h3>Приём по городам</h3><div class="scroll"><table id="summary"></table></div></div>
-</div></main><script src="../config.js"></script><script src="../common.js"></script><script src="../xlsx.full.min.js"></script><script src="admin.js"></script></html>
+</div></main><script src="../config.js?v=3"></script><script src="../common.js"></script><script src="../xlsx.full.min.js"></script><script src="panel.js"></script></html>
